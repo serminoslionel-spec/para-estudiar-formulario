@@ -1,0 +1,100 @@
+<!-- `<!DOCTYPE html>`: Define al navegador que este documento es un archivo HTML5 moderno -->
+<!DOCTYPE html> 
+<!-- `<html lang="es">`: Nodo raíz de la página; el atributo `lang="es"` indica que el contenido está en español -->
+<html lang="es"> 
+<head> 
+    <!-- `<meta charset="UTF-8">`: Atributo `charset` que codifica los caracteres para mostrar tildes, eñes y símbolos correctamente -->
+    <meta charset="UTF-8"> 
+    <!-- `<meta name="viewport"...>`: Atributo `name` que controla la vista del navegador; `content` ajusta la escala inicial en celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- `<title>`: Define el título textual que se verá en la pestaña superior del navegador web -->
+    <title>Formulario</title> 
+    <!-- `<link>`: Etiqueta que vincula un archivo externo; `rel="stylesheet"` indica que es una hoja de estilos; `href` define la ruta del archivo CSS -->
+    <link rel="stylesheet" href="css/estilos.css"> 
+</head> 
+<body> 
+    <!--En el header pueded ir el nombre de la pagina, el logo, una barra de navegacion. Este muestra siempre en la parte superior de una pagina web--> 
+    <header> 
+        <!-- `<h1>`: Título de jerarquía principal (nivel 1); se usa una sola vez por página para el encabezado más importante -->
+        <h1>Registro de datos personales</h1> 
+    </header> 
+    
+    <!--La etiqueta main es donde se coloca el contenido principal de nuestra pagina--> 
+    <main> 
+        <!-- `<form>`: Contenedor del formulario; el atributo `action=""` especifica la URL o destino a donde se enviarán los datos al presionar el botón -->
+        <form action=""> 
+            <!-- `<div>`: Bloque contenedor genérico que se utiliza para agrupar y organizar visualmente los elementos del formulario -->
+            <div> 
+                <!-- `<label>`: Etiqueta de texto descriptiva; el atributo `for="nombreCompleto"` intenta asociar el texto con el identificador de un input -->
+                <label for="nombreCompleto">Nombre Completo:</label> 
+                <!-- `<input>`: Campo de entrada; `type="text"` define que acepta texto libre; `placeholder="..."` muestra un texto de guía tenue; `required` hace obligatorio rellenar el campo antes de enviar -->
+                <input type="text" placeholder="Acá va tu nombre completo" required> 
+                <!-- `<br>`: Etiqueta de salto de línea que rompe el flujo visual y empuja el siguiente elemento a la fila de abajo -->
+                <br><!--Salto de linea--> 
+                
+                <!-- `<label>`: Texto descriptivo; el atributo `for="dni"` busca vincular este texto con un campo de documento de identidad -->
+                <label for="dni">DNI:</label> 
+                <!-- `<input>`: Entrada de datos; `type="number"` restringe el campo para que solo acepte números; `placeholder="..."` da la instrucción de tipeo; `required` impide avanzar si está vacío -->
+                <input type="number" placeholder="DNI sin puntos" required> 
+                <br> 
+                
+                <!-- `<label>`: Texto que indica al usuario que debe ingresar su dirección de correo electrónico en el campo siguiente -->
+                <label for="correoElectronico">Correo Electronico</label> 
+                <!-- `<input>`: Entrada de datos; `type="email"` activa una validación automática en el navegador que exige el formato con un "@" y un dominio; `required` lo vuelve mandatorio -->
+                <input type="email" placeholder="ejemplo@gmail.com" required> 
+                <br> 
+                
+                <!-- `<label>`: Texto que señaliza la casilla destinada a la información de contacto telefónico -->
+                <label for="celular">Celular</label> 
+                <!-- `<input>`: Entrada de datos; `type="number"` limita la escritura a caracteres numéricos; `placeholder="..."` muestra un ejemplo de llenado; al no tener "required" es un campo opcional -->
+                <input type="number" placeholder="Acá va tu número de celular"> 
+                <br> 
+                
+                <!-- `<label>`: Texto informativo que antecede al selector de la fecha de nacimiento del usuario -->
+                <label for="fechaNacimineto">Fecha de Nacimineto: </label> 
+                <!-- `<input>`: Entrada de datos; `type="date"` genera una interfaz nativa de calendario con campos de día, mes y año; `required` obliga a elegir una fecha -->
+                <input type="date" required> 
+                <br> 
+                
+                <!-- `<label>`: Encabezado de texto plano que introduce la sección de opciones múltiples para la elección del género -->
+                <label for="genero">Genero: </label> 
+                <br> 
+                
+                <!-- `<label>`: Texto descriptivo que acompaña individualmente a la primera opción de selección de género -->
+                <label for="fem">Femenino</label> 
+                <!-- `<input>`: Casilla de selección redonda; `type="radio"` define un botón de opción circular que comúnmente trabaja en grupos excluyentes -->
+                <input type="radio"> 
+                
+                <!-- `<label>`: Texto descriptivo asociado visualmente a la segunda alternativa de género disponible -->
+                <label for="masc">Masculino</label> 
+                <!-- `<input>`: Botón circular; `type="radio"` define otra opción de selección individual de la lista -->
+                <input type="radio"> 
+                
+                <!-- `<label>`: Texto descriptivo asignado a la tercera variante de identidad de género en el formulario -->
+                <label for="otro">No binario</label> 
+                <!-- `<input>`: Botón circular; `type="radio"` define la última opción de selección tipo radio de este bloque -->
+                <input type="radio"> 
+                <br> 
+                
+                <!-- `<label>`: Etiqueta de texto que introduce de manera clara el menú de opciones para la nacionalidad -->
+                <label for="nacionalidad">Nacionalidad: </label> 
+                <!-- `<select>`: Crea un menú o lista desplegable que agrupa múltiples opciones elegibles para el usuario -->
+                <select> 
+                    <!-- `<option>`: Elemento de la lista; `selected` hace que aparezca de primero por defecto; `disabled` bloquea la opción para que el usuario no pueda reelegirla tras abrir el menú -->
+                    <option selected disabled>Seleccionar...</option> 
+                    <!-- `<option>`: Define un elemento elegible dentro de la lista desplegable que almacena y representa el valor "Argentina" -->
+                    <option>Argentina</option> 
+                    <!-- `<option>`: Define un elemento elegible dentro de la lista desplegable que almacena y representa el valor "Chile" -->
+                    <option>Chile</option> 
+                    <!-- `<option>`: Define un elemento elegible dentro de la lista desplegable que almacena y representa el valor "Mexico" -->
+                    <option>Mexico</option> 
+                    <!-- `<option>`: Define un elemento elegible dentro de la lista desplegable que almacena y representa el valor "España" -->
+                    <option>España</option> 
+                </select> 
+            </div> 
+            <!-- `<button>`: Elemento interactivo de pulsación; el atributo `type="submit"` le otorga la función nativa de empaquetar y disparar los datos del formulario hacia el destino del `action` -->
+            <button type="submit">Enviar</button> 
+        </form> 
+    </main> 
+</body> 
+</html>

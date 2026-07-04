@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(97, 110, 107); /*Color de fondo*/
+    color: white;/*Color de texto*/
+    font-family: Arial, Helvetica, sans-serif;/*Fuente-Tipografia*/
+}
+
+form {
+    width: 200px;/*Ancho del formulario*/
+    background-color: rgb(25, 25, 110);/*Color de fondo*/
+    border-radius: 5px;/*Borde redondeado*/
+    font-size: 15px;/*Tamaño de la fuente*/
+    padding: 20px; /*Espaciado por dentro del contorno del formulario*/
+    margin: 20px;/*Espaciado por fuera del contorno*/
+}
+
+button {
+    background-color: rgb(38, 38, 255);
+    border-radius: 50px;
+}
+
+button:hover { /*Estos estilos se aplican cuando se pasa el cursor por encima del boton*/
+    background-color: cadetblue;
+    /*opacity: 50%; Da un efecto de transparencia*/
+}
